@@ -9,11 +9,11 @@
   "devDependencies": {
     "axios": "^0.27.2",
     "sass": "^1.56.1",
-    "vite": "^3.2.4",
+    "vite": "^8.4.0",
     "vue": "^3.2.45"
   },
   "dependencies": {
     "@vespaiach/axios-fetch-adapter": "^0.3.1",
-    "@vitejs/plugin-vue": "^3.2.0"
+    "@vitejs/plugin-vue": "^6.0.11"
   }
 }
