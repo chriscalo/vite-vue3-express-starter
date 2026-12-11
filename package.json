@@ -4,6 +4,9 @@
   "description": "A starter repo for Vue 3 + Vite + Express",
   "author": "chris.calo@gmail.com (Chris Calo)",
   "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
   "workspaces": [
     "api",
     "ui"
